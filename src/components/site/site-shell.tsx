@@ -14,8 +14,7 @@ const navigation = [
 export function SiteHeader() {
   const pathname = useRouterState({ select: (state) => state.location.pathname });
   return <header className="site-header">
-    <Link to="/" className="wordmark" aria-label={`${profile.name} — home`}><span className="monogram-k">k</span><span className="monogram-z">z</span><span className="monogram-dot">.</span></Link>
-    <span className="bookmark-accent" aria-hidden="true" />
+    <Link to="/" className="wordmark" aria-label={`${profile.name} — home`}>kz<span>.</span></Link>
     <nav aria-label="Main navigation" className="site-nav">
       {navigation.map(({ to, label }) => <Button asChild variant="nav" key={to}><Link to={to} activeOptions={{ exact: true }} aria-current={pathname.replace(/\/$/, '') === to.replace(/\/$/, '') ? 'page' : undefined}>{label}</Link></Button>)}
     </nav>
@@ -28,7 +27,7 @@ export function SiteFooter() {
 }
 
 export function PageIntro({ number, title, accent, description }: { number: string; title: string; accent: string; description: string }) {
-  return <section className="page-intro"><span className="eyebrow"><span className="scientific-mark" aria-hidden="true">{number === '02' ? '∑' : number === '03' ? '∆' : '→'}</span>{number} / {title.toUpperCase()}</span><h1>{title}<span className="title-accent">{accent}</span></h1><p>{description}</p><div className="page-notebook"><NotebookDiagram variant={number === '02' ? 'geometry' : 'signal'} /></div></section>;
+  return <section className="page-intro"><span className="eyebrow">{number} / {title.toUpperCase()}</span><h1>{title}<span className="title-accent">{accent}</span></h1><p>{description}</p><div className="page-notebook"><NotebookDiagram variant={number === '02' ? 'geometry' : 'signal'} /></div></section>;
 }
 
 export function PageLink({ to, children }: { to: '/interests' | '/education' | '/experience'; children: React.ReactNode }) {
