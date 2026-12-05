@@ -35,4 +35,5 @@ use the editor.
 - Prerender every content route and deploy only `dist/client` to GitHub Pages; static hosting must not require the generated server bundle.
 - Use `VITE_SITE_BASE` for both Vite asset paths and the router basepath; GitHub project pages must work under a repository subdirectory.
 - Keep shared navigation and footer in the root layout, and visual styles in the global semantic design system; this preserves consistent navigation and presentation across all pages.
+- Self-host typefaces through installed font packages and separate body, display, interface, and annotation font tokens; static hosting stays self-contained and typography changes remain consistent.
 - Render notebook diagrams as decorative, browser-safe inline SVG using global semantic tokens; the visual signature stays self-contained for static hosting and does not enter the accessibility reading order.
