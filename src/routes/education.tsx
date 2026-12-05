@@ -1,0 +1,9 @@
+import { createFileRoute } from '@tanstack/react-router';
+import { PageIntro } from '@/components/site/site-shell';
+import { education } from '@/lib/profile';
+import { pageHead } from '@/lib/page-head';
+
+export const Route = createFileRoute('/education')({ head: () => pageHead('Education', 'Konstantinos Zouridakis’s academic journey: computer science at NKUA and automation systems and robotics at NTUA.'), component: Education });
+function Education() {
+  return <><PageIntro number="02" title="Always" accent=" learning." description="A foundation in computer science. A growing perspective on the systems that shape our world." /><section className="timeline education-timeline">{education.map(item => <article className="timeline-item" key={item.degree}><div className="timeline-meta"><span className="eyebrow">{item.period}</span><span className="study-status">{item.status === 'In progress' && <span className="status-dot" />}{item.status}</span></div><div className="timeline-content"><h2>{item.degree}</h2><h3>{item.institution}</h3><p className="department">{item.department}</p><p>{item.description}</p></div></article>)}</section><section className="editorial-section certifications"><div className="section-side"><span className="eyebrow">BEYOND THE DEGREE</span><h2>Languages &<br /><em>certifications.</em></h2></div><ul className="certification-list"><li><span>English Proficiency</span><span>Michigan State University</span></li><li><span>German Language</span><span>B1 level</span></li><li><span>PBXact Certified Essentials</span><span>Sangoma University</span></li></ul></section></>;
+}

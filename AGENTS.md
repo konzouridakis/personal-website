@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Website architecture
+
+- Keep profile content in a browser-safe data module and render it through TanStack content routes; this keeps the website independent of server APIs.
+- Prerender every content route and deploy only `dist/client` to GitHub Pages; static hosting must not require the generated server bundle.
+- Use `VITE_SITE_BASE` for both Vite asset paths and the router basepath; GitHub project pages must work under a repository subdirectory.
+- Keep shared navigation and footer in the root layout, and visual styles in the global semantic design system; this preserves consistent navigation and presentation across all pages.

@@ -2,6 +2,10 @@
 
 - [x] Establish editorial style, white background with vivid accents, and elegant serif typography.
 - [x] Review the supplied visual reference.
-- [ ] Collect display name and personal content from the user.
-- [ ] Build the personal website with interests, education, and experience.
-- [ ] Prepare and verify static files for GitHub Pages.
+- [x] Collect display name and personal content from the user's CV.
+- [x] Confirm a typography-led design with no photographs.
+- [x] Keep interests limited to the scientific fields in the CV for now.
+- [x] Build the personal website with interests, education, and experience.
+- [x] Configure static generation and add a GitHub Pages workflow that verifies every generated page before deployment.
+- [x] Verify navigation and layouts on mobile, tablet, and desktop.
+- [ ] Run the first GitHub Pages deployment and verify generated output (requires the user's GitHub repository with Pages enabled).

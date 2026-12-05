@@ -8,9 +8,15 @@
 // hosting already compresses at the edge.
 // You can pass additional config via defineConfig({ vite: { ... }, etc... }) if needed.
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
+import { staticPages } from './src/lib/static-pages';
 
 export default defineConfig({
+  vite: { base: process.env['VITE_SITE_BASE'] || '/' },
+  ...(process.env['GITHUB_PAGES'] === 'true' ? { nitro: false as const } : {}),
   tanstackStart: {
+    router: { basepath: process.env['VITE_SITE_BASE'] || '/' },
+    pages: staticPages(process.env['VITE_SITE_BASE'] || '/'),
+    prerender: { enabled: true, autoStaticPathsDiscovery: false, crawlLinks: false, failOnError: true },
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
     // nitro/vite builds from this
     server: { entry: "server" },

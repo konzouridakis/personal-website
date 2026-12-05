@@ -1,0 +1,38 @@
+name: Deploy static website to GitHub Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: '1.4.5'
+      - uses: actions/configure-pages@v5
+        id: pages
+      - run: bun install --frozen-lockfile
+      - name: Build static pages
+        run: bun run build
+        env:
+          GITHUB_PAGES: 'true'
+          VITE_SITE_BASE: ${{ steps.pages.outputs.base_path }}/
+      - name: Verify static output
+        run: bun run scripts/check-static-output.ts dist/client
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist/client
+      - uses: actions/deploy-pages@v4
+        id: deployment
