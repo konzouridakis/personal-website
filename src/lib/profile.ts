@@ -5,6 +5,7 @@ export const profile = {
   email: 'konzouridakis@gmail.com',
   intro: 'Exploring the space between computation, electronics, and the physical world.',
   bio: 'I am a computer scientist and engineer with a foundation in mathematics and physics. My work connects algorithms and machine learning with electronic systems, signal processing, and robotics.',
+  motivation: 'Curiosity is what draws me to science and engineering.',
 };
 
 export const experience = [
@@ -31,4 +32,12 @@ export const skills = [
   { title: 'Machine learning', items: 'TensorFlow · PyTorch · NLTK · spaCy' },
   { title: 'Electronics & systems', items: 'VHDL · LTSpice · MIPS · Linux · Multithreading' },
   { title: 'Visualization & tools', items: 'OpenGL · Matplotlib · Seaborn · Plotly · Git · Wireshark' },
+];
+
+// Topic questions are editorial prompts, not quotations or claims of project results.
+export const interestNotes = [
+  { topic: 'Machine learning', question: 'How does data become a useful prediction?', steps: ['Data', 'Features', 'Model', 'Prediction'] },
+  { topic: 'Robotics & automation', question: 'How does a system respond to the world around it?', steps: ['Sense', 'Compute', 'Act', 'Observe'] },
+  { topic: 'Signal processing', question: 'What information can we recover from a noisy signal?', steps: ['Signal', 'Filter', 'Features', 'Information'] },
+  { topic: 'Bioinformatics', question: 'What can computation reveal about biological systems?', steps: ['Biological data', 'Analysis', 'Patterns'] },
 ];

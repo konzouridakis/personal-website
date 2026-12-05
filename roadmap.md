@@ -11,3 +11,4 @@
 - [ ] Run the first GitHub Pages deployment and verify generated output (requires the user's GitHub repository with Pages enabled).
 - [x] Add a scientific-notebook visual signature and replace the green accent with deep magenta.
 - [x] Preserve the centered two-line name and italic surname during aesthetic refinements.
+- [x] Ground the personal introduction in curiosity and replace decorative diagrams with notes on actual interests, preserving magenta and balanced composition.
