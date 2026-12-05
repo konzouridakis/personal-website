@@ -13,3 +13,4 @@
 - [x] Preserve the centered two-line name and italic surname during aesthetic refinements.
 - [x] Restore the previous magenta notebook design after the interest-note redesign was rejected.
 - [x] Make the lettering more elegant and delicate and notebook marks more precise and technical, preserving existing spacing.
+- [ ] Warm the design with a lived-in notebook atmosphere and very pale blush background (awaiting personal-touch choice).
