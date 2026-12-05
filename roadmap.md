@@ -14,4 +14,5 @@
 - [x] Restore the previous magenta notebook design after the interest-note redesign was rejected.
 - [x] Make the lettering more elegant and delicate and notebook marks more precise and technical, preserving existing spacing.
 - [x] Warm the design with a lived-in notebook atmosphere, very pale blush background, and small handwritten margin accents.
-- [x] Soften rigid dividers and timelines without adding texture or extending handwriting beyond the margins.
+- [x] Restore the pale-blush handwritten notebook version with its original dividers and timelines after the open-entry refinement was rejected.
+- [ ] Explore alternative warmth refinements with a well-loved notebook atmosphere and more spontaneous margin accents (awaiting the visual-softness choice).
