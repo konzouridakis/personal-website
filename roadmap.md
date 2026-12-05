@@ -16,4 +16,4 @@
 - [x] Warm the design with a lived-in notebook atmosphere, very pale blush background, and small handwritten margin accents.
 - [x] Restore the pale-blush handwritten notebook version with its original dividers and timelines after the open-entry refinement was rejected.
 - [x] Restore the earlier restrained handwritten accents while retaining the serif body font, and verify the result.
-- [ ] Add a personal monogram, a few restrained mathematical marks beside existing labels, and one slim magenta bookmark accent without texture or extra ruling (awaiting movement and personal-welcome choices).
+- [x] Refine the top “kz.” mark into a personal monogram, add a few restrained mathematical marks beside existing labels and one slim magenta bookmark accent, and verify; do not add animation, texture, or extra ruling.

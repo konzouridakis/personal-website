@@ -25,7 +25,7 @@ function Index() {
     </section>
 
     <section className="editorial-section introduction" id="introduction">
-      <div className="section-side"><span className="eyebrow">01 / A LITTLE ABOUT ME</span><div className="section-notebook"><NotebookDiagram variant="geometry" /></div></div>
+      <div className="section-side"><span className="eyebrow"><span className="scientific-mark" aria-hidden="true">∴</span>01 / A LITTLE ABOUT ME</span><div className="section-notebook"><NotebookDiagram variant="geometry" /></div></div>
       <div className="section-body"><h2>Not just one discipline.<br /><em>A world of connections.</em></h2><p>{profile.bio}</p><p>I’m drawn to problems that cross boundaries — where theory becomes something tangible, and an idea becomes a working system.</p><PageLink to="/interests">What sparks my curiosity</PageLink></div>
     </section>
 
