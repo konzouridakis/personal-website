@@ -102,19 +102,25 @@
 .scroll-link { display: grid; place-items: center; width: 34px; height: 34px; border: 1px solid var(--border); border-radius: 50%; transition: color 180ms, transform 180ms; }
 .scroll-link svg { width: 14px; }
 .scroll-link:hover { color: var(--primary); transform: translateY(3px); }
-.interest-note { margin: 0; padding: 24px 0; border-top: 1px solid var(--notebook-line); text-align: left; }
-.interest-note figcaption p { font-family: var(--font-display); font-size: 26px; line-height: 1.2; margin-top: 12px; max-width: 400px; }
-.interest-note .eyebrow { color: var(--primary); font-weight: 400; }
-.note-sequence { list-style: none; padding: 0; margin: 22px 0 0; display: flex; flex-wrap: wrap; gap: 10px 12px; }
-.note-sequence li { display: flex; align-items: center; gap: 12px; font-family: var(--font-notebook); font-size: 10px; color: var(--muted-foreground); }
-.note-sequence svg { width: 14px; height: 14px; color: var(--primary); flex-shrink: 0; }
-.introduction { display: block; text-align: center; }
-.introduction .section-body { margin: 20px auto 0; }
-.introduction .section-body > p { margin-inline: auto; }
-.home-interest-notes { max-width: 900px; margin: 48px auto 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; }
-.interest-item > .interest-note { margin-top: 30px; padding-bottom: 0; }
+.notebook-diagram { width: 150px; }
+.notebook-drawing { width: 100%; display: block; overflow: visible; }
+.notebook-drawing text { fill: var(--muted-foreground); font: italic 10px var(--font-display); }
+.diagram-grid { stroke: var(--notebook-grid); stroke-width: 0.6; }
+.diagram-axis { stroke: var(--notebook-line); stroke-width: 0.8; }
+.diagram-ink { stroke: var(--primary); stroke-width: 1.2; stroke-linecap: round; stroke-linejoin: round; }
+.diagram-guide { stroke: var(--notebook-line); stroke-width: 0.8; stroke-dasharray: 3 4; }
+.diagram-point { fill: var(--primary); }
+.diagram-caption { display: block; margin-top: 11px; font: 8px var(--font-notebook); color: var(--muted-foreground); white-space: nowrap; }
+.hero-note { position: absolute; top: 160px; pointer-events: none; }
+.hero-note-left { left: 6%; transform: rotate(-5deg); }
+.hero-note-right { right: 6%; transform: rotate(4deg); }
+.notebook-margin { position: absolute; top: 64px; font: 9px var(--font-notebook); color: var(--muted-foreground); pointer-events: none; }
+.notebook-margin-left { left: 6%; }
+.notebook-margin-right { right: 6%; }
 .hero-bottom { background-image: repeating-linear-gradient(to right, var(--notebook-line) 0 1px, transparent 1px 12px); background-size: 100% 5px; background-repeat: no-repeat; background-position: bottom; }
 .eyebrow, .hero-location, .hero-bottom > span, .current-year span { font-family: var(--font-notebook); }
+.section-notebook { margin-top: 38px; }
+.page-notebook { position: absolute; right: 8%; bottom: 52px; }
 .timeline-meta { border-left: 1px solid var(--notebook-line); padding-left: 17px; position: relative; }
 .timeline-meta::before { content: '+'; position: absolute; left: -5px; top: -10px; background: var(--background); color: var(--primary); font: 14px var(--font-notebook); }
 .editorial-section { max-width: 1440px; margin: auto; display: grid; grid-template-columns: 1fr 1.65fr; gap: 50px; padding: 69px 6% 78px; }
@@ -144,10 +150,10 @@
 .footer-main .editorial-link { font-size: 15px; }
 .footer-bottom { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 15px; border-top: 1px solid var(--border); padding-top: 22px; margin: 42px auto 0; max-width: 1267px; font-size: 9px; color: var(--muted-foreground); }
 .footer-name { color: var(--foreground); }
-.page-intro { max-width: 1440px; margin: auto; position: relative; padding: 78px 6% 65px; border-bottom: 1px solid var(--border); text-align: center; }
-.page-intro h1 { max-width: 1050px; font-family: var(--font-display); font-size: 83px; font-weight: 400; line-height: 1.04; margin: 21px auto 0; }
+.page-intro { max-width: 1440px; margin: auto; position: relative; padding: 78px 6% 65px; border-bottom: 1px solid var(--border); }
+.page-intro h1 { max-width: 1050px; font-family: var(--font-display); font-size: 83px; font-weight: 400; line-height: 1.04; margin-top: 21px; }
 .title-accent { color: var(--primary); font-style: italic; }
-.page-intro > p { max-width: 465px; font-size: 13px; color: var(--muted-foreground); line-height: 1.85; margin: 24px auto 0; }
+.page-intro > p { max-width: 465px; font-size: 13px; color: var(--muted-foreground); line-height: 1.85; margin-top: 24px; }
 .intro-asterisk { position: absolute; right: 8%; bottom: 64px; width: 64px; height: 64px; color: var(--primary); stroke-width: 1; }
 .interest-grid { max-width: 1440px; margin: auto; padding: 10px 6% 70px; display: grid; grid-template-columns: 1fr 1fr; column-gap: 70px; }
 .interest-item { padding: 42px 0; border-bottom: 1px solid var(--border); }
@@ -180,6 +186,9 @@
   .home-intro { padding: 42px 5% 0; }
   .home-intro h1 { font-size: 92px; }
   .hero-bottom { margin-top: 43px; }
+  .hero-note { display: none; }
+  .notebook-margin { top: 24px; font-size: 8px; }
+  .page-notebook .notebook-diagram { width: 115px; }
   .editorial-section { padding: 49px 5%; gap: 35px; grid-template-columns: 1fr 1.8fr; }
   .section-body h2, .section-side h2 { font-size: 39px; }
   .current-section { padding: 42px 5%; gap: 30px; grid-template-columns: 1fr 1.8fr; }
@@ -206,8 +215,11 @@
   .hero-role { font-size: 12px; margin-top: 21px; }
   .hero-description { font-size: 12px; max-width: 270px; }
   .hero-location { font-size: 8px; }
-  .home-interest-notes { grid-template-columns: 1fr; gap: 8px; margin-top: 32px; }
-  .interest-note figcaption p { font-size: 25px; }
+  .notebook-margin { top: 23px; font-size: 7px; }
+  .notebook-margin-right { display: none; }
+  .notebook-margin-left { left: 50%; transform: translateX(-50%); white-space: nowrap; }
+  .section-notebook { display: none; }
+  .page-notebook { display: none; }
   .hero-bottom { margin-top: 49px; padding-bottom: 23px; grid-template-columns: 1fr auto; }
   .hero-bottom > span { font-size: 7px; }
   .hero-bottom > span:last-child { display: none; }
