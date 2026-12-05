@@ -9,5 +9,5 @@
 - [x] Configure static generation and add a GitHub Pages workflow that verifies every generated page before deployment.
 - [x] Verify navigation and layouts on mobile, tablet, and desktop.
 - [ ] Run the first GitHub Pages deployment and verify generated output (requires the user's GitHub repository with Pages enabled).
-- [ ] Refine the visual identity and replace the green accent (awaiting the user's new color and visual-signature choices).
+- [x] Add a scientific-notebook visual signature and replace the green accent with deep magenta.
 - [x] Preserve the centered two-line name and italic surname during aesthetic refinements.

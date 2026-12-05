@@ -1,5 +1,6 @@
 import { createFileRoute } from '@tanstack/react-router';
-import { ArrowDown, Asterisk, MoveUpRight } from 'lucide-react';
+import { ArrowDown, MoveUpRight } from 'lucide-react';
+import { NotebookDiagram } from '@/components/site/notebook-diagram';
 import { PageLink } from '@/components/site/site-shell';
 import { profile, experience } from '@/lib/profile';
 import { pageHead } from '@/lib/page-head';
@@ -17,11 +18,14 @@ function Index() {
       <p className="hero-role">{profile.role}</p>
       <p className="hero-description">Exploring the space between computation,<br className="desktop-break" /> electronics, and the physical world.</p>
       <div className="hero-bottom"><span>A CURIOUS MIND. A CONNECTED WORLD.</span><a href="#introduction" aria-label="Read my introduction" className="scroll-link"><ArrowDown /></a><span>COMPUTATION / ENGINEERING / SCIENCE</span></div>
-      <span className="hero-cross hero-cross-left" aria-hidden="true">+</span><span className="hero-cross hero-cross-right" aria-hidden="true">+</span>
+      <div className="hero-note hero-note-left"><NotebookDiagram /></div>
+      <div className="hero-note hero-note-right"><NotebookDiagram variant="geometry" /></div>
+      <span className="notebook-margin notebook-margin-left" aria-hidden="true">[ observation → understanding ]</span>
+      <span className="notebook-margin notebook-margin-right" aria-hidden="true">φ / a work in progress</span>
     </section>
 
     <section className="editorial-section introduction" id="introduction">
-      <div className="section-side"><span className="eyebrow">01 / A LITTLE ABOUT ME</span><Asterisk className="section-asterisk" aria-hidden="true" /></div>
+      <div className="section-side"><span className="eyebrow">01 / A LITTLE ABOUT ME</span><div className="section-notebook"><NotebookDiagram variant="geometry" /></div></div>
       <div className="section-body"><h2>Not just one discipline.<br /><em>A world of connections.</em></h2><p>{profile.bio}</p><p>I’m drawn to problems that cross boundaries — where theory becomes something tangible, and an idea becomes a working system.</p><PageLink to="/interests">What sparks my curiosity</PageLink></div>
     </section>
 

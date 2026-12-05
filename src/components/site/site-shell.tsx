@@ -1,5 +1,6 @@
 import { Link, useRouterState } from '@tanstack/react-router';
-import { ArrowUpRight, Asterisk } from 'lucide-react';
+import { ArrowUpRight } from 'lucide-react';
+import { NotebookDiagram } from './notebook-diagram';
 import { Button } from '@/components/ui/button';
 import { profile } from '@/lib/profile';
 
@@ -26,7 +27,7 @@ export function SiteFooter() {
 }
 
 export function PageIntro({ number, title, accent, description }: { number: string; title: string; accent: string; description: string }) {
-  return <section className="page-intro"><span className="eyebrow">{number} / {title.toUpperCase()}</span><h1>{title}<span className="title-accent">{accent}</span></h1><p>{description}</p><Asterisk className="intro-asterisk" aria-hidden="true" /></section>;
+  return <section className="page-intro"><span className="eyebrow">{number} / {title.toUpperCase()}</span><h1>{title}<span className="title-accent">{accent}</span></h1><p>{description}</p><div className="page-notebook"><NotebookDiagram variant={number === '02' ? 'geometry' : 'signal'} /></div></section>;
 }
 
 export function PageLink({ to, children }: { to: '/interests' | '/education' | '/experience'; children: React.ReactNode }) {
