@@ -15,4 +15,5 @@
 - [x] Make the lettering more elegant and delicate and notebook marks more precise and technical, preserving existing spacing.
 - [x] Warm the design with a lived-in notebook atmosphere, very pale blush background, and small handwritten margin accents.
 - [x] Restore the pale-blush handwritten notebook version with its original dividers and timelines after the open-entry refinement was rejected.
-- [x] Apply and verify a warm serif body font and more spontaneous margin accents, preserving the restored dividers, layout, and smooth blush background.
+- [x] Restore the earlier restrained handwritten accents while retaining the serif body font, and verify the result.
+- [ ] Choose other subtle personal touches (awaiting answers about small details, movement, and personal welcome).
