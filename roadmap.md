@@ -12,4 +12,4 @@
 - [x] Add a scientific-notebook visual signature and replace the green accent with deep magenta.
 - [x] Preserve the centered two-line name and italic surname during aesthetic refinements.
 - [x] Restore the previous magenta notebook design after the interest-note redesign was rejected.
-- [ ] Make the lettering more elegant and delicate while preserving existing spacing (awaiting notebook-detail choice before applying the combined refinement).
+- [x] Make the lettering more elegant and delicate and notebook marks more precise and technical, preserving existing spacing.
