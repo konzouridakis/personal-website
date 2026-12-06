@@ -41,3 +41,4 @@ use the editor.
 - Bundle generated photographic assets locally for static hosting; Lovable's root-relative asset delivery paths are not public external-hosting URLs.
 - Draw workspace illustrations as inline SVG components colored through the shared fill and stroke helper classes; interactive objects stay real buttons and the drawings follow the design tokens without image requests.
 - Drive scroll movement from one scroll listener that publishes a CSS variable, skipped when visitors prefer reduced motion; decorative motion never blocks reading or needs a server.
+- Keep the router's trailing-slash mode on `always` and prefix public-folder links with the Vite base URL; static hosts serve each page from a folder under the repository path, and other modes break prerendering.

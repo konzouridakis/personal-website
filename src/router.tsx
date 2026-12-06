@@ -9,6 +9,8 @@ export const getRouter = () => {
   const router = createRouter({
     routeTree,
     basepath: import.meta.env['VITE_SITE_BASE'] || '/',
+    // GitHub Pages serves each page from a folder, so page addresses end with a slash.
+    trailingSlash: 'always',
     context: { queryClient },
     scrollRestoration: true,
     // Lets Query own freshness; set caching defaults on the QueryClient, not the router.
