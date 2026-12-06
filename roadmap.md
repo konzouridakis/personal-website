@@ -4,7 +4,9 @@
 
 - [x] Review Aura Bora as the new visual reference.
 - [x] Record pale pink, wine, and moss palette and mixed drawings/photography preference.
-- [ ] Clarify the desired drawing character and visual boldness with the user.
+- [x] Clarify the desired drawing character and visual boldness with the user.
+- [x] Transform the page into the illustrated science workspace with pale pink, wine, and moss bands, serif lettering, and mixed drawings and photos.
+- [x] Add the four interactions: responsive objects, a circuit that lights up, objects revealing notes, and gentle scroll movement.
 
 ## Fresh personal website
 

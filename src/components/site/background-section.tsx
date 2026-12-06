@@ -3,6 +3,7 @@ import { Plus, Minus } from 'lucide-react';
 import { Accordion, AccordionItem, AccordionContent } from '@/components/ui/accordion';
 import { Button } from '@/components/ui/button';
 import { education, experience, skills } from '@/lib/profile';
+import { Atom, Books, Oscilloscope, Spark } from './illustrations';
 
 function BackgroundEntry({ value, period, title, subtitle, children }: { value: string; period: string; title: string; subtitle: string; children: React.ReactNode }) {
   return <AccordionItem value={value} className="background-entry">
@@ -21,8 +22,10 @@ function BackgroundEntry({ value, period, title, subtitle, children }: { value: 
 
 export function BackgroundSection() {
   return <>
-    <section id="education" className="background-section page-section" aria-labelledby="education-heading">
-      <div className="section-heading"><span className="section-label">My education</span><h2 id="education-heading">Always learning.</h2><p>Computer science is where I started. Electronics and robotics are where I’m continuing to grow.</p></div>
+    <section id="education" className="band band-paper background-section" aria-labelledby="education-heading">
+      <span className="doodle doodle-education-spark"><Spark /></span>
+      <div className="band-inner band-split">
+      <div className="section-heading"><span className="section-label">My education</span><h2 id="education-heading">Always<br /><em>learning.</em></h2><p>Computer science is where I started. Electronics and robotics are where I’m continuing to grow.</p><span className="heading-drawing"><Books /></span></div>
       <Accordion type="multiple" className="background-list">
         {education.map(item => <BackgroundEntry key={item.degree} value={item.degree} period={item.period} title={item.degree} subtitle={item.institution}>
           <span className="entry-status">{item.status}</span><p>{item.description}</p><p>{item.department}</p>
@@ -31,9 +34,12 @@ export function BackgroundSection() {
           <ul><li>English Proficiency — Michigan State University</li><li>German — B1 level</li><li>PBXact Certified Essentials — Sangoma University</li></ul>
         </BackgroundEntry>
       </Accordion>
+      </div>
     </section>
-    <section id="experience" className="background-section page-section" aria-labelledby="experience-heading">
-      <div className="section-heading"><span className="section-label">My experience</span><h2 id="experience-heading">Learning by doing.</h2><p>From communications and machine learning to microelectronics, these are the places I’ve put my curiosity to work.</p></div>
+    <section id="experience" className="band band-wine background-section" aria-labelledby="experience-heading">
+      <span className="doodle doodle-experience-atom"><Atom /></span>
+      <div className="band-inner band-split band-split-reverse">
+      <div className="section-heading"><span className="section-label">My experience</span><h2 id="experience-heading">Learning<br /><em>by doing.</em></h2><p>From communications and machine learning to microelectronics, these are the places I’ve put my curiosity to work.</p><span className="heading-drawing"><Oscilloscope /></span></div>
       <Accordion type="multiple" className="background-list">
         {experience.map(item => <BackgroundEntry key={item.company} value={item.company} period={item.period} title={item.company} subtitle={item.role}>
           <p className="entry-place">{item.location}</p><p>{item.description}</p><ul>{item.details.map(detail => <li key={detail}>{detail}</li>)}</ul>
@@ -42,6 +48,7 @@ export function BackgroundSection() {
           <div className="toolkit-grid">{skills.map(skill => <div key={skill.title}><h4>{skill.title}</h4><p>{skill.items}</p></div>)}</div>
         </BackgroundEntry>
       </Accordion>
+      </div>
     </section>
   </>;
 }

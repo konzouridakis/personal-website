@@ -39,3 +39,5 @@ use the editor.
 - Render the complete personal website in a shared browser-safe page, with in-page navigation and legacy content routes opening the corresponding section; this preserves existing links while supporting a continuous reading experience.
 - Use accessible multi-open accordions for background details; concise highlights remain visible and expanded details require no server.
 - Bundle generated photographic assets locally for static hosting; Lovable's root-relative asset delivery paths are not public external-hosting URLs.
+- Draw workspace illustrations as inline SVG components colored through the shared fill and stroke helper classes; interactive objects stay real buttons and the drawings follow the design tokens without image requests.
+- Drive scroll movement from one scroll listener that publishes a CSS variable, skipped when visitors prefer reduced motion; decorative motion never blocks reading or needs a server.
