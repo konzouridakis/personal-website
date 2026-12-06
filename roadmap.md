@@ -1,5 +1,11 @@
 # Personal website
 
+## Warm sketchbook direction
+
+- [x] Review Aura Bora as the new visual reference.
+- [x] Record pale pink, wine, and moss palette and mixed drawings/photography preference.
+- [ ] Clarify the desired drawing character and visual boldness with the user.
+
 ## Fresh personal website
 
 - [x] Rebuild as one continuous, open and balanced page with a centered name and conversational introduction.
