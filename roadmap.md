@@ -1,5 +1,12 @@
 # Personal website
 
+## Fresh personal website
+
+- [x] Rebuild as one continuous, open and balanced page with a centered name and conversational introduction.
+- [x] Apply white, burgundy, and ink colors with serif lettering and meaningful close-up imagery.
+- [x] Present electronics and health-science interests and expandable education and experience highlights.
+- [x] Preserve static GitHub Pages hosting and verify navigation, expansion, imagery, and mobile layouts.
+
 - [x] Establish editorial style, white background with vivid accents, and elegant serif typography.
 - [x] Review the supplied visual reference.
 - [x] Collect display name and personal content from the user's CV.

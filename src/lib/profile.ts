@@ -3,8 +3,8 @@ export const profile = {
   role: 'Computer Scientist & Engineer',
   location: 'Athens, Greece',
   email: 'konzouridakis@gmail.com',
-  intro: 'Exploring the space between computation, electronics, and the physical world.',
-  bio: 'I am a computer scientist and engineer with a foundation in mathematics and physics. My work connects algorithms and machine learning with electronic systems, signal processing, and robotics.',
+  intro: 'Hi, I’m Konstantinos, a computer scientist and engineer in Athens. I’m curious about how things work — especially electronics, and how they can connect with health sciences to make a difference in people’s lives.',
+  bio: 'What I enjoy about electronics is the mix of creativity and science: understanding an idea, then finding a way to make it work. Bringing that together with health sciences feels especially meaningful to me — a way to turn curiosity into something that could help others.',
 };
 
 export const experience = [

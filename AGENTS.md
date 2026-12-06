@@ -36,4 +36,6 @@ use the editor.
 - Use `VITE_SITE_BASE` for both Vite asset paths and the router basepath; GitHub project pages must work under a repository subdirectory.
 - Keep shared navigation and footer in the root layout, and visual styles in the global semantic design system; this preserves consistent navigation and presentation across all pages.
 - Self-host typefaces through installed font packages and separate body, display, interface, and annotation font tokens; static hosting stays self-contained and typography changes remain consistent.
-- Render notebook diagrams as decorative, browser-safe inline SVG using global semantic tokens; the visual signature stays self-contained for static hosting and does not enter the accessibility reading order.
+- Render the complete personal website in a shared browser-safe page, with in-page navigation and legacy content routes opening the corresponding section; this preserves existing links while supporting a continuous reading experience.
+- Use accessible multi-open accordions for background details; concise highlights remain visible and expanded details require no server.
+- Bundle generated photographic assets locally for static hosting; Lovable's root-relative asset delivery paths are not public external-hosting URLs.
